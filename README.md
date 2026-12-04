@@ -5,8 +5,10 @@ Personal portfolio website for Kelechi Ukanwa, Executive Assistant to founders, 
 ## Pages
 
 - `index.html`: home page with services, a finance case study summary, content work and experience
+- `social.html`: social media, content and UGC version of the portfolio, served at `/social`
 - `case-study.html`: the full case study, linked from the "Read the full case study" button
-- `assets/`: images and videos used on both pages
+- `assets/`: images and videos used on all pages
+- `vercel.json`: turns on clean URLs, so `/social` works without `.html`
 
 ## Hosting
 
