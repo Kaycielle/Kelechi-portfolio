@@ -1,1 +1,7 @@
-{ "cleanUrls": true }
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/social/", "destination": "/social.html" },
+    { "source": "/social", "destination": "/social.html" }
+  ]
+}
